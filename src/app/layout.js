@@ -7,8 +7,27 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
-        {children}
+      <head />
+      <body
+        style={{
+          backgroundColor: 'lightblue',
+          padding: '1rem',
+        }}
+      >
+        <header>
+          <p>Header</p>
+        </header>
+
+        <main>{children}</main>
+
+        <footer
+          style={{
+            backgroundColor: 'lightblue',
+            padding: '1rem',
+          }}
+        >
+          <p>Footer</p>
+        </footer>
       </body>
     </html>
   );
